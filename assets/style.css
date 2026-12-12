@@ -1,0 +1,207 @@
+/* PENGATURAN UTAMA */
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #334155;
+    margin: 0;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #172554;
+    padding: 16px 30px;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+/* JUDUL */
+h1, h2, h3 {
+    color: #172554;
+    font-weight: bold;
+}
+
+.page-title {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* KONTEN */
+.container {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: white;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card-header {
+    background-color: #dbeafe;
+    color: #172554;
+    font-weight: bold;
+}
+
+/* TOMBOL */
+.btn-pink,
+.btn-primary {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 16px;
+}
+
+.btn-pink:hover,
+.btn-primary:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* TOMBOL EDIT */
+.btn-warning {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* TOMBOL HAPUS */
+.btn-danger {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #b91c1c;
+    color: white;
+}
+
+/* TABEL */
+.table {
+    background-color: white;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #dbeafe;
+    color: #172554;
+    text-align: center;
+}
+
+.table td {
+    text-align: center;
+}
+
+/* FORM */
+.form-control,
+.form-select {
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #172554;
+}
+
+/* FOOTER */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* TAMPILAN STRUK */
+.receipt-card {
+    background-color: white;
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.receipt-header {
+    text-align: center;
+    background-color: #172554;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.receipt-header h2 {
+    color: white;
+    font-weight: bold;
+}
+
+.receipt-header h5 {
+    background-color: #2563eb;
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.receipt-info {
+    margin: 25px 0;
+}
+
+.receipt-info p {
+    margin-bottom: 10px;
+}
+
+.receipt-total {
+    background-color: #dbeafe;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: right;
+    margin-top: 20px;
+}
+
+.receipt-total h3 {
+    color: #172554;
+    font-weight: bold;
+}
+
+.receipt-thanks {
+    text-align: center;
+    color: #64748b;
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+
+/* CETAK STRUK */
+@media print {
+    body {
+        background-color: white !important;
+    }
+
+    .navbar,
+    footer,
+    .no-print {
+        display: none !important;
+    }
+
+    .receipt-card {
+        box-shadow: none;
+        margin: 0 auto;
+    }
+}
